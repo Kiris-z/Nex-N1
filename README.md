@@ -8,7 +8,7 @@
 🏠 <a href="https://nex.sii.edu.cn"><b>Home&nbspPage</b></a>&nbsp&nbsp | &nbsp&nbsp
 🤗 <a href="https://hf.co/collections/nex-agi/nex-n1"><b>Model</b></a>&nbsp&nbsp | &nbsp&nbsp
 🤗 <a href="https://huggingface.co/datasets/nex-agi/agent-sft"><b>Data</b></a>&nbsp&nbsp | &nbsp&nbsp
-📑 <a href=""><b>Tech&nbspReport&nbsp(Coming&nbspSoon)</b></a>&nbsp&nbsp
+📑 <a href="./Nex-N1-TechReport.pdf"><b>Tech&nbspReport</b></a>&nbsp&nbsp
 </div>
 
 # Nex-N1

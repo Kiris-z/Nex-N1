@@ -6,32 +6,48 @@
 
 <div align="center">
 🏠 <a href="https://nex.sii.edu.cn"><b>Home&nbspPage</b></a>&nbsp&nbsp | &nbsp&nbsp
-🤗 <a href="https://hf.co/collections/nex-agi/nex-n1"><b>Model</b></a>&nbsp&nbsp | &nbsp&nbsp
-🤗 <a href="https://huggingface.co/datasets/nex-agi/agent-sft"><b>Data</b></a>&nbsp&nbsp | &nbsp&nbsp
-📑 <a href="./Nex-N1-TechReport.pdf"><b>Tech&nbspReport</b></a>&nbsp&nbsp
+🤗 <a href="https://hf.co/collections/nex-agi/nex-n2"><b>Model</b></a>&nbsp&nbsp | &nbsp&nbsp
+🤗 <a href="[TODO: N2 dataset URL, e.g. https://huggingface.co/datasets/nex-agi/agent-sft]"><b>Data</b></a>&nbsp&nbsp | &nbsp&nbsp
+📑 <a href="./Nex-N2-TechReport.pdf"><b>Tech&nbspReport</b></a>&nbsp&nbsp
 </div>
 
-# Nex-N1
+# Nex-N2
 
-Nex is a next-generation, full-stack agentic platform that brings foundation models, synthetic data pipelines, RL training, agent frameworks, and deployment tools together in one unified ecosystem.
-DeepSeek-V3.1-Nex-N1 is the flagship release of the Nex-N1 series — a post-trained model designed to highlight agent autonomy, tool use, and real-world productivity.
-We are committed to making it easier than ever to build and deploy AI agents by offering researchers and entrepreneurs a high-performance, reliable, and cost-effective "out-of-the-box" agent system.
+**An agentic model with Agentic Thinking.**
 
-## Highlights
+Today, we are officially releasing and open-sourcing our next-generation model, **Nex-N2** — an agent model built for real-world productivity scenarios. With first-tier coding and agentic capabilities, Nex-N2 keeps driving complex, long-horizon tasks forward in real environments to deliver stable, end-to-end results.
 
-- **Full spectrum model matrix:** From 8B to 671B parameters, the Nex series covers everything from edge-friendly setups to frontier-scale deployments.
-- **Agent-focused performance:** Demonstrates industry-leading results on programming, tool-use, web-search, and other multi-hop reasoning tasks.
-- **Production-ready utility:** Excels at mini-app development, website authoring, slide creation, and immersive role-play—delivering immediate productivity
-gains.
-- **End-to-end control:** Developers can build the entire data-to-deployment loop on top of Nex, ensuring sovereignty while keeping costs predictable.
-- **Open ecosystem:** Turnkey synthetic data pipelines, curated datasets, Nex-N1 checkpoints, the NexAU Agent framework, the EaaS MoE inference stack, and NexRL
-training services are all openly available.
+Over the past year, a paradigm shift led by Vibe Coding and Harness Engineering has been redefining the limits of LLM agents. From dialogue, to reasoning, to agents that execute long-horizon tasks with environmental feedback, the tasks models must handle keep growing harder, the contexts longer, and the environments more realistic. The core of next-generation model competition is no longer *whether a model can think*, but whether it can reliably and efficiently turn thinking into actions that are executable, verifiable, and iterable.
+
+Rather than treating reasoning, tool use, and environment execution as separate capabilities, Nex-N2 unifies them through an **Agentic Thinking** framework that connects requirement understanding, task planning, code implementation, environmental feedback, evaluation and debugging, and continuous iteration into a single closed loop. The framework has two parts:
+
+- **Adaptive Thinking** lets the model decide on its own when to think and how deeply — executing simple actions quickly while reasoning thoroughly on critical decisions.
+- **Coherent Thinking** carries one consistent reasoning paradigm across general reasoning and diverse agentic tasks, staying consistent across tasks and modalities to enable stable capability transfer.
+
+<!-- TODO: replace with the Agentic Thinking framework diagram -->
+<div align="center">
+  <img src="./Nex-N2-agentic-thinking.png" width="80%"/>
+</div>
+
+Across real agentic workflows — agentic coding, deep research, tool calling, and terminal execution — Nex-N2 reaches first-tier performance, with substantial gains over the previous-generation Nex-N1 on multiple authoritative benchmarks. In real productivity scenarios such as OpenClaw one-person-company workflows, end-to-end game development, and web and multimodal generation, it likewise demonstrates outstanding usability, robustness, and stability.
+
+## Open Source
+
+In keeping with our commitment to open source, Nex-N2 is fully open-sourced starting today:
+
+- **Project Home:** [TODO: project home URL]
+- **Models:** [Hugging Face]([TODO: Hugging Face URL]) | [ModelScope]([TODO: ModelScope URL])
+- **Online Demo:** [TODO: demo URL]
+- **OpenRouter:** [TODO: OpenRouter URL]
+
+We welcome developers and enterprises to integrate and try Nex-N2, and to share feedback with us via [TODO: issues / community / email].
 
 ## Performance
 
-Nex-N1 is evaluated on six representative agentic benchmarks (general + professional). The model consistently ranks at or near the top across tool-using, web-search, and coding-heavy evaluations, showing strong readiness for real-world agent workflows.
+Nex-N2 is evaluated across a comprehensive suite of agentic, coding, web-search, and reasoning benchmarks against leading proprietary and open models. The Nex-N2 models consistently rank at or near the top across tool-using, web-search, and coding-heavy evaluations, showing strong readiness for real-world agent workflows.
 
-![Nex-N1 Benchmark Overview](./Nex-N1-Benchamrk-white.png)
+<!-- TODO: replace with the Nex-N2 benchmark overview figure -->
+![Nex-N2 Benchmark Overview](./Nex-N2-Benchmark-white.png)
 
 <ul align="left" style="font-size:12px; color:#6c757d;">
   <li>Data points are sourced by default from the model’s official technical report or blog, as well as the benchmark’s official results. All other metrics were tested in strict compliance with the official standard evaluation framework.</li>
@@ -40,17 +56,35 @@ Nex-N1 is evaluated on six representative agentic benchmarks (general + professi
   <li>Terminal-Bench2 is evaluated using the official Terminus2 agent.</li>
 </ul>
 
-Nex-N1 provides various size models from 8B to 671B for different usage scenarios.
+Nex-N2 ships in two variants — **Nex-N2-Mini** and **Nex-N2-Pro** — covering different latency and quality trade-offs. The table below reports their scores alongside leading proprietary and open models across our full evaluation suite.
 
-| Model | GAIA2 | τ2-Bench | SWE-bench Verified | Terminal-Bench2 | BaxBench | BFCL v4 |
-| --- | --- | --- | --- | --- | --- | --- |
-| [DeepSeek-V3.1-Nex-N1](https://huggingface.co/nex-agi/DeepSeek-V3.1-Nex-N1) | 29.5 | 80.2 | 70.6 | 31.8 | 59.7 | 65.3 |
-| [Qwen3-32B-Nex-N1](https://huggingface.co/nex-agi/Qwen3-32B-Nex-N1) | 16.7 | 72.1 | 50.5 | 16.7 | 34.8 | 60.5 |
-| [Qwen3-30B-A3B-Nex-N1](https://huggingface.co/nex-agi/Qwen3-30B-A3B-Nex-N1) | 11.3 | 65.3 | 29.7 | 8.3 | 13.6 | 51.9 |
-| [internlm3-8B-Nex-N1](https://huggingface.co/nex-agi/internlm3-8B-Nex-N1) | 8.6 | 63.0 | 20.3 | - | - | 44.5 |
+| Benchmark | [GPT-5.5](https://openai.com/index/introducing-gpt-5-5/) | [Opus 4.7](https://www.anthropic.com/news/claude-opus-4-7) | [Kimi-K2.6](https://huggingface.co/moonshotai/Kimi-K2.6) | [GLM-5.1](https://huggingface.co/zai-org/GLM-5.1) | MiniMax M3 | [DeepSeek-V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) | Qwen3.7-Max | **Nex-N2-Mini** | **Nex-N2-Pro** |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| TAU3 |  |  |  | 70.6 |  |  |  | 65.9 | 71.1 |
+| WildClawBench | 58.2 | 62.2 |  | 48.2 |  | 43.7 |  | 47.7 | 53.5 |
+| Toolathlon | 55.6 | 52.8 | 50 | 40.7 |  | 52.8 |  |  | 51.9 |
+| BrowseComp | 84.4 | 73.9/78.4/79.8 | 83.2/86.3 | 68.0/79.3 | 83.5 | 83.4 |  | 74.1 | 83.7 |
+| Wildsearch |  |  | 80.8 |  |  |  |  | 62 | 75.6 |
+| [Terminal-Bench 2.1](https://www.tbench.ai/benchmarks/terminal-bench-2-1) | 83.4 | 66.1 |  | 58.7 | 66 | 67.9 |  | 60.7 | 75.3 |
+| SWE-Bench Verified | 82.7 | 87.6 | 80.2 |  |  | 80.6 | 80.4 | 74.4 | 80.8 |
+| SWE-Bench Pro | 58.6 | 64.3 | 58.6 |  | 59.0 | 55.4 | 60.6 |  | 58.8 |
+| SWE Atlas QnA | 45.43 | 40.30 |  |  | 37.9 |  |  |  | 37.9 |
+| SWE Atlas RF | 44.79 | 48.57 |  |  |  |  |  |  | 40 |
+| SWE Atlas TW | 42.59 | 38.51 |  |  | 30.8 |  |  |  | 33.3 |
+| [DeepSWE](https://www.together.ai/blog/deepswe) | 70 | 54 | 24 | 18 |  | 8 |  |  | 30 |
+| GDPval | 1769 | 1753 | 1482 | 1535 | - | 1554 | 1546 |  | 1605 |
+| IFEval |  |  | 94.5 | 94.5 |  | 91.9 | 94.3 | 89.1 | 94 |
+| [GPQA Diamond](https://epoch.ai/benchmarks/gpqa-diamond) | 93.6 | 94.2 | 90.5 | 86.2 |  | 90.1 | 92.4 | 82.6 | 90.7 |
+| Apex |  |  | 24.0 | 11.5 |  | 38.3 | 44.5 | 9.4 | 36.5 |
+| mcp atlas | 75.3 | 77.3 | 66.6 |  | 74.2 | 73.6 | 76.4 |  |  |
+| AIME26 |  |  | 96.4 |  |  |  |  |  |  |
+| Live code bench v6 |  |  | 89.6 |  |  | 93.5 |  |  |  |
+| Longbench V2 |  |  |  |  |  | 51.5 (Base) |  |  |  |
+| HLE | 41.4 | 46.9 | 36.4 | 34.7 |  | 37.3 |  | 19.5 | 29.6 |
 
-Nex-N1 demonstrates competitive performance across all evaluation scenarios, showing particularly strong results in practical coding and HTML generation tasks.
+Nex-N2 demonstrates competitive performance across all evaluation scenarios, showing particularly strong results in practical coding and HTML generation tasks.
 
+<!-- TODO: replace with the Nex-N2 coding/HTML evaluation figures -->
 <div align="center">
   <img src="./coding-eval.png" width="80%"/>
   <div>Practical Coding Evaluation</div>
@@ -81,14 +115,10 @@ Nex-series models support robust function-calling capabilities. To maximize the 
 python -m sglang.launch_server --model-path /path/to/your/model --tool-call-parser qwen3_coder
 ```
 
-### Mini Program Development
+### Reasoning Parser
 
-Nex-N1 is optimized for mini program development. For optimal performance, we recommend using Claude Code configured with both `context7` and a search MCP.
+Nex-series models emit explicit reasoning traces. Add the `--reasoning-parser qwen3` flag to parse the reasoning content separately from the final response. It can be combined with the function-calling parser above:
 
-```shell
-claude mcp add --transport http context7 https://mcp.context7.com/mcp --header "CONTEXT7_API_KEY: [CONTEXT7_API_KEY]"
-
-claude mcp add --transport stdio serper-search --env SERPER_API_KEY=[SERPER_API_KEY]  -- npx -y serper-search-scrape-mcp-server
+```bash
+python -m sglang.launch_server --model-path /path/to/your/model --tool-call-parser qwen3_coder --reasoning-parser qwen3
 ```
-
-Refer to <https://github.com/upstash/context7> for more details on setting up `context7`.

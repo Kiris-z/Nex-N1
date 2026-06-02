@@ -24,11 +24,6 @@ Rather than treating reasoning, tool use, and environment execution as separate 
 - **Adaptive Thinking** lets the model decide on its own when to think and how deeply — executing simple actions quickly while reasoning thoroughly on critical decisions.
 - **Coherent Thinking** carries one consistent reasoning paradigm across general reasoning and diverse agentic tasks, staying consistent across tasks and modalities to enable stable capability transfer.
 
-<!-- TODO: replace with the Agentic Thinking framework diagram -->
-<div align="center">
-  <img src="./Nex-N2-agentic-thinking.png" width="80%"/>
-</div>
-
 Across real agentic workflows — agentic coding, deep research, tool calling, and terminal execution — Nex-N2 reaches first-tier performance, with substantial gains over the previous-generation Nex-N1 on multiple authoritative benchmarks. In real productivity scenarios such as OpenClaw one-person-company workflows, end-to-end game development, and web and multimodal generation, it likewise demonstrates outstanding usability, robustness, and stability.
 
 ## Open Source
@@ -44,17 +39,9 @@ We welcome developers and enterprises to integrate and try Nex-N2, and to share 
 
 ## Performance
 
-Nex-N2 is evaluated across a comprehensive suite of agentic, coding, web-search, and reasoning benchmarks against leading proprietary and open models. The Nex-N2 models consistently rank at or near the top across tool-using, web-search, and coding-heavy evaluations, showing strong readiness for real-world agent workflows.
+We evaluate Nex-N2 in real agentic workflows along three directions — agentic tasks, coding tasks, and general tasks — covering benchmarks across tool calling, search-based decision-making, software engineering, and terminal execution. Nex-N2-Pro delivers strong performance that keeps pace with top-tier models such as GPT-5.5 and Opus 4.7: it excels at coding (e.g., 75.3 on Terminal-Bench 2.1) and long-horizon tasks (1605 on GDPval), and shows especially strong generalization and competitiveness on newer benchmarks like SWE-Atlas and DeepSWE. On general capability and core reasoning, it stands on par with leading frontier models.
 
-<!-- TODO: replace with the Nex-N2 benchmark overview figure -->
 ![Nex-N2 Benchmark Overview](./Nex-N2-Benchmark-white.png)
-
-<ul align="left" style="font-size:12px; color:#6c757d;">
-  <li>Data points are sourced by default from the model’s official technical report or blog, as well as the benchmark’s official results. All other metrics were tested in strict compliance with the official standard evaluation framework.</li>
-  <li>Results for Tau2-bench are derived via a weighted average.</li>
-  <li>For SWE-verified-bench, test results are based on an internal scaffold built with OpenHands—using a 128k context length and 150 maximum steps—and represent the average of four runs.</li>
-  <li>Terminal-Bench2 is evaluated using the official Terminus2 agent.</li>
-</ul>
 
 Nex-N2 ships in two variants — **Nex-N2-Mini** and **Nex-N2-Pro** — covering different latency and quality trade-offs. The table below reports their scores alongside leading proprietary and open models across our full evaluation suite.
 
@@ -81,21 +68,6 @@ Nex-N2 ships in two variants — **Nex-N2-Mini** and **Nex-N2-Pro** — covering
 | Live code bench v6 |  |  | 89.6 |  |  | 93.5 |  |  |  |
 | Longbench V2 |  |  |  |  |  | 51.5 (Base) |  |  |  |
 | HLE | 41.4 | 46.9 | 36.4 | 34.7 |  | 37.3 |  | 19.5 | 29.6 |
-
-Nex-N2 demonstrates competitive performance across all evaluation scenarios, showing particularly strong results in practical coding and HTML generation tasks.
-
-<!-- TODO: replace with the Nex-N2 coding/HTML evaluation figures -->
-<div align="center">
-  <img src="./coding-eval.png" width="80%"/>
-  <div>Practical Coding Evaluation</div>
-</div>
-
-<div align="center">
-  <img src="./html-eval.png" width="80%"/>
-  <div>HTML Generation Evaluation</div>
-</div>
-
-Refer to <https://huggingface.co/datasets/nex-agi/coding-eval> and  <https://huggingface.co/datasets/nex-agi/html-eval> for more details.
 
 ## Usage
 
